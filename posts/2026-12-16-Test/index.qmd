@@ -1,0 +1,14 @@
+---
+title: "Posts forthcoming!"
+#description: "Testing"
+
+date: 12-16-2026
+date-format: "D MMMM, YYYY"
+categories: [philosophy]
+#citation:
+  #url: https://samanthacsik.github.io/posts/2022-10-24-my-blog-post/
+#image: preview-image.png
+draft: false
+---
+
+Please check back in the near future.

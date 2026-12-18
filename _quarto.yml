@@ -1,0 +1,65 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  favicon: images/academic.png
+  title: "Dillon Lamarche"
+  navbar:
+    background: "#38040E"
+    search: true
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+      - sidebar:research
+      - education.qmd
+      - sidebar:presentations
+      - sidebar:awards
+      - sidebar:teaching
+      - posts.qmd
+    right:
+      - href: "https://dillonlamarche.github.io"
+        text: "Github"
+        icon: github
+  sidebar:
+    - id: research
+      title: "Research"
+      style: "docked"
+      background: light
+      contents:
+        - research/publications.qmd
+        - research/workingpapers.qmd
+    - id: presentations
+      title: "Presentations"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+        - presentations/conferences.qmd
+        - presentations/othertalks.qmd
+    - id: awards
+      title: "Awards"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents: 
+        - awards/scholarships.qmd
+        - awards/prizes.qmd
+    - id: teaching
+      title: "Teaching"
+      style: "docked"
+      collapse-level: 2
+      contents:
+        - teaching/TAexperience.qmd
+        - teaching/portfolio.qmd
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+
+

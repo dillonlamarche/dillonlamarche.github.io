@@ -1,0 +1,23 @@
+---
+title: "Dillon Lamarche"
+about:
+  template: trestles
+  image: images/academic.png
+  links:
+    - text: "{{< ai philpapers >}} PhilPapers"
+      href: https://philpeople.org/profiles/dillon-lamarche
+    - text: "{{< ai orcid >}} ORCID"
+      href: https://orcid.org/0009-0002-7477-0158
+    - icon: envelope
+      text: Email
+      href: mailto:lamarchd@mcmaster.ca
+    #- icon: github
+      #text: Github
+      #href: https://github.com/dillonlamarche
+---
+
+## Welcome! Bienvenue! Witaj!
+
+I am a master's student in philosophy at McMaster University. My website provides information about my academic background, research interests, publications, presentations, teaching experiences, and so on.
+
+Je suis un étudiant de maîtrise en philosophie à l'université de McMaster. Mon site web présente de l'information sur mon parcours académique, mes intérêts de recherches, mes publications, expériences d'enseignement, et ainsi de suite.

@@ -1,0 +1,12 @@
+---
+title: "Teaching Experience"
+---
+
+**Teaching Assistant**, Department of Philosophy, McMaster University, Hamilton, Ontario, Canada
+
+| Year | Term | Course | Tutorials | Instructor |
+|---------------|---------------|---------------|---------------|---------------|
+| 2027 | Winter | [PHILOS2D03 (Bioethics) W27](https://mcmaster.simplesyllabusca.com/en-US/doc/kkdquwxjc/Winter-2027-PHILOS-2D03-C01-BRUDERMA-Bioethics?mode=view) | 2 | Dr. Michael Bruder |
+| 2026 | Fall | [PHILOS1B03 (Philosophy, Law, and Society) F26](https://mcmaster.simplesyllabusca.com/en-US/doc/zgx3irnsl/Fall-2026-PHILOS-1B03-C01-BRUDERMA-Philosophy,-Law-and-Society?mode=view) | 2 | Dr. Michael Bruder |
+| 2026 | Winter | [PHILOS1B03 (Philosophy, Law, and Society) W26](https://mcmaster.simplesyllabusca.com/en-US/doc/vgd1ej420/Winter-2026-PHILOS-1B03-C01-LEFERMAA?mode=view) | 2 | Dr. Alexander Leferman |
+| 2025 | Fall | [PHILOS1B03 (Philosophy, Law, and Society) F25](https://mcmaster.simplesyllabusca.com/en-US/doc/ikupip30l/Fall-2025-PHILOS-1B03-C01-LEFERMAA-?mode=view) | 2 | Dr. Alexander Leferman |
