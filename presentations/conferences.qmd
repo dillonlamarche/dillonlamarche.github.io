@@ -2,10 +2,11 @@
 title: "Conferences"
 ---
 
-* 8^th^ International Conference in Philosophy and Economics — Paradoxes and Contradictions, Nancy, France, May 2026\
+1. Rationality and Utility: Janina Hosiasson’s Decision Theory Between 1931 and 1935, 8^th^ International Conference in Philosophy and Economics — Paradoxes and Contradictions, Nancy, France, May 2026\
 [PHILOECO 2026 Program](https://philoeco2026.sciencesconf.org/program)
 
-* Canadian Philosophical Association Congress, Halifax, Canada, June 2026\
+1. Probability and Information: Janina Hosiasson’s Interpretation of Probability Between 1931 and
+1935, Canadian Philosophical Association Congress, Halifax, Canada, June 2026\
 [CPA 2026 Program](https://www.acpcpa.ca/cpages/cpa26-acp26)
 
 ![Testing my setup a couple days before my presentation at the 8th International Conference in Philosophy and Economics in Nancy, France. (Eventually, I would notice the typo(s) on the slide.)](france.png)

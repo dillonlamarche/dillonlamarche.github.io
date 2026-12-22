@@ -13,8 +13,8 @@ website:
         text: Home
       - about.qmd
       - sidebar:research
-      - education.qmd
       - sidebar:presentations
+      - education.qmd
       - sidebar:awards
       - sidebar:teaching
       - posts.qmd
@@ -24,7 +24,7 @@ website:
         icon: github
   sidebar:
     - id: research
-      title: "Research"
+      title: "Publications"
       style: "docked"
       background: light
       contents:

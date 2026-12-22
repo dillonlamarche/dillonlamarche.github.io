@@ -1,4 +1,6 @@
 ---
-title: "Publications"
+title: "Journal Articles"
 ---
-1. Forthcoming paper in the history of analytical philosophy.
+1. Lamarche, Dillon. Forthcoming. “Probability and Rationality: Janina Hosiasson’s Decision Theory Between 1931 and 1935.” *Journal for the History of Analytical Philosophy*.
+
+![Janina Hosiasson (1899-1942) from the Lvov-Warsaw School.](JHL.jpg)

@@ -7,6 +7,4 @@ I have research interests in the history of analytical philosophy (especially, J
 
 J'ai des intérêts de recherche dans l'histoire de la philosophie analytique (surtout, Janina Hosiasson, l'école Lvov-Varsovie, et les théories de la rationalité) et l'intersection de la philosophie et de l'économie (surtout, la théorie de la décision, l'ontologie sociale, et les systèmes économiques).
 
-![A picture of Janina Hosiasson.](images/JHL.jpg)
-
-![A picture of some of the members of the Lvov-Warsaw School.](images/LWS.png)
+![Some members of the Lvov-Warsaw School.](images/LWS.png)
